@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/MediaFilterSDK-Swift.h</key>
 		<data>
-		1BdX4gVoKPpqJuaGQXSbc4Tx4Yg=
+		79c6eICfVpPqBUkvZ4r4fd/AA8o=
 		</data>
 		<key>Headers/MediaFilterSDK.h</key>
 		<data>
@@ -22,47 +22,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		YYFx2W/cv0NGXfe4n6qVSlvLD6A=
+		PWDuSutal4MAvMslbivheBodb9A=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		cIi4ddQGgGGSQbHscbb8d68sFq8=
+		vHjjV77LdeKrYXSRU4o/4mF5PsA=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		uQlRABAGc/8JYH16yCMVUnZdvSk=
+		ALFdZcxHeB/+ST1pVG9XGRkA6iw=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		2WCnZGKjDxjP/gWFtPCJLmHrPOY=
+		/Fy0JA4YkNd6HFT/8bGyguFhfYw=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		uQlRABAGc/8JYH16yCMVUnZdvSk=
+		ALFdZcxHeB/+ST1pVG9XGRkA6iw=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		LcBGLwN5uqDVgh6M4jdiWOYklTo=
+		PDomT8scvOQlLFerYOmwrYI7Gas=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		cIi4ddQGgGGSQbHscbb8d68sFq8=
+		vHjjV77LdeKrYXSRU4o/4mF5PsA=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		mr61KIrDWlF5GSyHNc3CYhdiqVQ=
+		OoYstQUF2h1xdczjl3uFXugPR9E=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		YznEsovFCj7F/EDSi5ELfe7kWcs=
+		4BKuU96nXSt6eISot9hzu3fk1kM=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		mr61KIrDWlF5GSyHNc3CYhdiqVQ=
+		OoYstQUF2h1xdczjl3uFXugPR9E=
 		</data>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		RAYEXsIrRNMmqmOrwiXWWJHtPoc=
+		zOe6tXTeabeXRqF3FkVu1lpKiWA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d5lcq0jRctLf5ZCS+qLKmN3g72jCPXrsrCgHp7ZZUYk=
+			HudM0gPPAO9pxFDzZ3ADspyi07NC3nxT8lSDO9F0Sog=
 			</data>
 		</dict>
 		<key>Headers/MediaFilterSDK.h</key>
@@ -103,70 +103,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7muxDX4ymfFZCfMTSrX5lHv/PuVas1X8XJKgs+p/4uc=
+			DLSbtNT+timhuCNGL4hBu2NJW3cW6xRoRjL6S0Nze6M=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8JCB2+J0D9Uj7UNkj6tdM71SAFhGNzpPJEbbeMhB6rk=
+			B2MKddeNhXghR6z9a0xSPcXJCJDifNGOibUozdIY7yQ=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VYFNY9cYkHNFKGYUg9TGejV21lGPr0TGwJIIPKs/nm8=
+			2p0iV7o1TX1DGbBR2r7J6BXtwB8tDaL0rJ1gb9i9zDo=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8JCB2+J0D9Uj7UNkj6tdM71SAFhGNzpPJEbbeMhB6rk=
+			B2MKddeNhXghR6z9a0xSPcXJCJDifNGOibUozdIY7yQ=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Uln9C+c16kxAVVDzNxGbJ5VIVDKAUwijnipDIrEkC5I=
+			6FPo7PcTP++uTrZHc//xMlj+GQiTIMxms1tbCm+g7P0=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7muxDX4ymfFZCfMTSrX5lHv/PuVas1X8XJKgs+p/4uc=
+			DLSbtNT+timhuCNGL4hBu2NJW3cW6xRoRjL6S0Nze6M=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CrfvCsfvvhhr8Rz8b123EvPHXQOmLa/s0TNMdxfnGIM=
+			w1mAiXNV4dNS26goLhcXhNYQv+25XvA062NHSv2+5Is=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pKtYmAfXtKoYTd4DiUC0zwZJUpzvlGtD3/mz7KyQazw=
+			v/7W/Z+zwsnJ3RoOM8NyQfvQKljkYJsaiOZ7HBYfqoI=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CrfvCsfvvhhr8Rz8b123EvPHXQOmLa/s0TNMdxfnGIM=
+			w1mAiXNV4dNS26goLhcXhNYQv+25XvA062NHSv2+5Is=
 			</data>
 		</dict>
 		<key>Modules/MediaFilterSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GQmwj31luKyNYD6T+AdQqwbuy0ngZTJyBObAn93aFIU=
+			PAumdrtPLgo0JLwFPUMDqo936IK753P1h5A8792WP3M=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
